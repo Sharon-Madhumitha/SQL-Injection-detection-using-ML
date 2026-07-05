@@ -98,7 +98,7 @@ def log_security_event(input_text, prediction, confidence, client_info):
         )
         conn.commit()
         cursor.close()
-        print(f"🔒 Security event logged: {prediction} from {client_info['ip_address']}")
+        print(f" Security event logged: {prediction} from {client_info['ip_address']}")
         return True
     except Exception as e:
         print(f"Logging error: {e}")
@@ -120,7 +120,7 @@ def block_ip_address(ip_address, mac_address, reason, blocked_by="system"):
         )
         conn.commit()
         cursor.close()
-        print(f"⛔ IP blocked: {ip_address} - {reason}")
+        print(f" IP blocked: {ip_address} - {reason}")
         return True
     except Exception as e:
         print(f"Error blocking IP: {e}")
@@ -153,10 +153,10 @@ def emergency_unblock():
             </head>
             <body class="bg-success text-white">
                 <div class="container text-center" style="padding: 100px;">
-                    <h1>✅ IP Successfully Unblocked!</h1>
+                    <h1> IP Successfully Unblocked!</h1>
                     <h3>Your IP {ip_address} has been unblocked</h3>
                     <p class="fs-5">You can now login normally</p>
-                    <a href="/" class="btn btn-light btn-lg mt-3">➡️ Go to Login Page</a>
+                    <a href="/" class="btn btn-light btn-lg mt-3"> Go to Login Page</a>
                 </div>
             </body>
             </html>
@@ -188,10 +188,10 @@ def nuclear_unblock():
             </head>
             <body class="bg-warning">
                 <div class="container text-center" style="padding: 100px;">
-                    <h1>☢️ Nuclear Unblock Complete!</h1>
+                    <h1> Nuclear Unblock Complete!</h1>
                     <h3>All IP addresses have been unblocked</h3>
                     <p class="fs-5">All security logs have been cleared</p>
-                    <a href="/" class="btn btn-primary btn-lg mt-3">➡️ Go to Login Page</a>
+                    <a href="/" class="btn btn-primary btn-lg mt-3"> Go to Login Page</a>
                 </div>
             </body>
             </html>
