@@ -487,11 +487,11 @@ def logout():
     return redirect('/')
 
 if __name__ == '__main__':
-    print("🚀 Starting SQL Injection Detection System...")
-    print("📊 Default credentials:")
+    print(" Starting SQL Injection Detection System...")
+    print(" Default credentials:")
     print("   Admin: admin / admin123")
     print("   User:  user1 / user123")
-    print("🔧 Emergency unblock routes:")
+    print(" Emergency unblock routes:")
     print("   http://localhost:5000/emergency-unblock")
     print("   http://localhost:5000/nuclear-unblock")
     app.run(debug=True, host='0.0.0.0', port=5000)
